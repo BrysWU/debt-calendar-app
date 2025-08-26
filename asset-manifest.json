@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/debt-calendar-app/static/css/main.a29fc9f0.css",
-    "main.js": "/debt-calendar-app/static/js/main.eb63bc8d.js",
+    "main.js": "/debt-calendar-app/static/js/main.6b5fb582.js",
     "index.html": "/debt-calendar-app/index.html",
     "main.a29fc9f0.css.map": "/debt-calendar-app/static/css/main.a29fc9f0.css.map",
-    "main.eb63bc8d.js.map": "/debt-calendar-app/static/js/main.eb63bc8d.js.map"
+    "main.6b5fb582.js.map": "/debt-calendar-app/static/js/main.6b5fb582.js.map"
   },
   "entrypoints": [
     "static/css/main.a29fc9f0.css",
-    "static/js/main.eb63bc8d.js"
+    "static/js/main.6b5fb582.js"
   ]
 }
